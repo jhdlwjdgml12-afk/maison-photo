@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src blob: data:; media-src blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Happy anniversary · Maison Photo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#482734;background:radial-gradient(ellipse at 50% 15%,#fffcf8aa,transparent 75%),repeating-linear-gradient(90deg,#ffe5ef 0 19px,#fff1f6 19px 38px);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;text-align:center;word-break:keep-all}
+main{width:min(100%,740px);padding:18px 12px calc(26px + env(safe-area-inset-bottom));margin:auto}
+[hidden]{display:none!important}button,select,textarea,input{font:inherit;font-size:16px;color:inherit;max-width:100%;accent-color:#933a5d}
+button,select,textarea,input:not([type=range]){background:#fffefa;border:1px solid #e0c2c9;border-radius:13px;padding:10px 14px}
+button{cursor:pointer;touch-action:manipulation;transition:background .2s,box-shadow .2s;min-height:44px}
+button:active{box-shadow:inset 0 2px 7px #67203935}button:disabled{opacity:.46;cursor:default}
+button.hot,button[aria-pressed=true]{background:#65263f;color:#fff9f4;border-color:#65263f}
+button.hot{box-shadow:0 3px 0 #41162a,0 6px 14px #50142824;padding-inline:24px}
+button.flat{border:0;background:none;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+h2{font:italic 32px Georgia,serif;margin:8px 0}p{margin:10px auto}
+small,.note{font-size:13px;color:#755461}.eyebrow{font:11px Georgia,serif;letter-spacing:.22em;text-transform:uppercase}
+section:not(#home){background:#fffcf9;border:1px solid #e7ced6;box-shadow:0 8px 24px #68133110;border-radius:24px;padding:18px 12px;margin-top:12px}
+.row{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin:12px auto}
+#home{max-width:412px;margin:clamp(2px,3vh,32px) auto 0}
+.machine{--chrome:linear-gradient(105deg,#797578,#fff 5%,#b3a9ac 12%,#fff 30%,#888084 62%,#fcfaff 82%,#aba5a7 94%,#fff);
+background:var(--chrome);padding:5px;border-radius:65px 65px 24px 24px;box-shadow:0 2px 0 #857478,0 25px 35px -14px #9628564d,0 4px 10px #80244725}
+.shell{background:linear-gradient(125deg,#fffcf4,#ffe9f0 38%,#fff9f4 65%,#ffd9e7);border-radius:60px 60px 20px 20px;padding:13px;box-shadow:inset 0 0 0 2px #fff9, inset 0 -4px 9px #b4747b60}
+.sign{background:#fffaf0;border:3px double #b5988f;border-radius:48px 48px 9px 9px;padding:13px 9px 8px;box-shadow:inset 0 0 23px #ffdb96aa,0 2px 2px white}
+.sign svg{width:94%;display:block;margin:5px auto 0;fill:#502533}
+.stage{display:grid;place-items:center;position:relative;isolation:isolate;overflow:hidden;margin:12px 0;border:5px ridge #eee2e1;border-radius:8px;height:clamp(274px,43svh,390px);background:radial-gradient(ellipse at center,#923650,#431322 90%)}
+.stage:before,.stage:after{content:"";inset:0 49.9% 0 0;position:absolute;z-index:-1;background:linear-gradient(#62112b60,transparent 12%,#fff3 28%,transparent 67%,#99033220),repeating-linear-gradient(92deg,#bc577c 0,#f39cbb 7px,#ffd0e1 15px,#fff0f6 21px,#ffcade 28px,#ed90b1 39px,#c0547f 47px,#a24064 51px);transition:transform .95s cubic-bezier(.28,.66,.21,1);box-shadow:inset -6px 0 14px #79163666,0 4px 15px #230e1588}
+.stage:after{inset:0 0 0 49.9%;transform:scaleX(-1)}
+.open .stage:before{transform:translateX(-81%)}.open .stage:after{transform:translateX(81%) scaleX(-1)}
+.ticket{width:85%;background:#fffcf3;padding:20px 10px 12px;outline:1px solid #bd7c89;outline-offset:-6px;box-shadow:1px 8px 21px #70032d47;transform:rotate(-4deg);position:relative}
+.ticket .bow{position:absolute;width:42%;left:29%;top:-34px;filter:drop-shadow(0 3px 2px #75183a40)}
+.ticket .title{width:94%;fill:#842247;display:block;margin:13px auto 4px}
+#pay{color:#ffeff1;width:80%}
+#slot{margin:10px auto 22px;background:#200912;border:6px ridge #dfd1cd;box-shadow:0 4px 9px #220611;width:104px;height:20px;border-radius:8px}
+#coin{position:relative;touch-action:none;border-radius:50%;width:94px;height:94px;padding:0;background:linear-gradient(137deg,#ffb4cd 4%,#fff4f6 26%,#ff87af 62%,#ffb2d4 77%,#de6288);border:5px double #fff5f7;color:#ad335a;font:40px Georgia;box-shadow:inset 0 0 0 3px #ce587b,inset 0 0 0 5px #ffedf2,0 5px 0 #bb4269,0 9px 15px #2e0912aa;text-shadow:0 2px #fff;cursor:grab}
+#coin span{display:block;font:10px Georgia;letter-spacing:.16em}
+#enter{border-radius:40px;font:15px Georgia;letter-spacing:.15em;padding:14px 24px;margin:3px}
+#layouts{display:grid;grid-template-columns:1fr 1fr;gap:9px;max-width:480px;margin:18px auto}
+#layouts button{font-size:14px;display:grid;place-items:center;gap:9px;padding:10px 3px}
+#layouts button:last-child{grid-column:1/-1}
+.strip{display:grid;gap:3px;background:white;padding:5px;box-shadow:0 2px 7px #67304231}.strip i{background:linear-gradient(140deg,#ffdce7,#de7e9d);width:clamp(20px,6vw,32px);aspect-ratio:4/3}
+.camera{position:relative;width:min(100%,520px,60vh);aspect-ratio:4/3;margin:auto;background:#31141f;border-radius:15px;overflow:hidden;color:white;display:grid;place-items:center}
+video{inset:0;position:absolute;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
+#count{position:relative;font:72px Georgia;text-shadow:0 3px 9px #411}
+#camMsg{position:absolute;bottom:10px;background:#270818ba;border-radius:10px;font-size:13px;padding:6px 12px;max-width:95%}#camMsg:empty,#notice:empty{display:none}
+#notice{color:#9c1b44;font-size:14px}
+#thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-width:460px;margin:auto}
+#thumbs button{position:relative;padding:2px;overflow:hidden;border:2px solid #ecd7db}
+#thumbs canvas{width:100%;display:block;border-radius:8px}
+#thumbs b{position:absolute;left:5px;top:4px;background:#722342;color:white;border-radius:50%;width:25px}
+#preview,#result{display:block;max-width:100%;max-height:49vh;max-height:49svh;width:auto;height:auto;margin:12px auto;box-shadow:0 3px 14px #3a0b1e30}
+#preview{touch-action:none;user-select:none;-webkit-user-select:none}
+#preview.zoom{max-height:none}
+#frame,#ink{width:51px;height:44px;padding:3px}#black{background:#111;color:white}
+#edit button:not(.hot),#edit select{font-size:14px;padding:9px 12px}
+#emoji{width:54%}textarea{width:100%;resize:vertical}
+details{padding:10px;border:1px solid #edd8de;border-radius:13px;margin:8px auto;text-align:left;max-width:520px}
+summary{cursor:pointer;font-weight:600}#controls{border-top:1px solid #ecd9dc;margin-top:10px;padding-top:5px}
+#controls label{display:flex;align-items:center;gap:10px;justify-content:center}
+#controls input[type=range]{width:65%;min-height:35px}
+progress{width:86%;accent-color:#af4770}
+#result{max-height:57vh;max-height:57svh;margin-top:0;animation:print 1.2s ease-out}
+.mouth{height:16px;background:#33121d;border:5px ridge #ebd9dc;border-radius:8px;margin:18px auto 0}
+@keyframes print{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head>
+<body><main>
+<section id="home">
+<div class="machine"><div class="shell">
+<div class="sign"><div class="eyebrow">✧ &nbsp; Maison de Souvenirs &nbsp; ✧</div><svg class="logo" role="img" aria-label="PHOTO BOOTH" viewBox="-60 -1710 16199 1970"><g transform="scale(1 -1)"><path transform="translate(0 0)" d="M736 1500Q927 1500 1048.5 1447.0Q1170 1394 1228.0 1297.5Q1286 1201 1286 1071Q1286 941 1228.0 846.5Q1170 752 1048.5 701.0Q927 650 736 650H537V39H716V0H45V39H226V1461H45V1500ZM537 689H696Q761 689 808.0 723.0Q855 757 885.5 813.0Q916 869 931.0 936.5Q946 1004 946 1071Q946 1138 931.0 1206.5Q916 1275 885.5 1333.0Q855 1391 808.0 1426.0Q761 1461 696 1461H537Z"/><path transform="translate(1425 0)" d="M1566 1500V1461H1386V39H1566V0H896V39H1076V721H537V39H716V0H45V39H226V1461H45V1500H716V1461H537V759H1076V1461H896V1500Z"/><path transform="translate(3088 0)" d="M776 -20Q616 -20 490.0 38.0Q364 96 275.5 201.0Q187 306 141.0 446.0Q95 586 95 750Q95 914 144.0 1054.0Q193 1194 283.0 1299.0Q373 1404 498.0 1462.0Q623 1520 776 1520Q928 1520 1053.0 1462.0Q1178 1404 1268.0 1299.0Q1358 1194 1406.5 1054.0Q1455 914 1455 750Q1455 586 1409.0 446.0Q1363 306 1275.0 201.0Q1187 96 1061.0 38.0Q935 -20 776 -20ZM776 17Q880 17 944.5 72.5Q1009 128 1044.5 228.0Q1080 328 1092.5 461.5Q1105 595 1105 750Q1105 905 1089.5 1038.5Q1074 1172 1037.0 1272.0Q1000 1372 936.0 1428.0Q872 1484 776 1484Q679 1484 615.0 1428.0Q551 1372 514.0 1272.0Q477 1172 461.0 1038.5Q445 905 445 750Q445 595 458.0 461.5Q471 328 506.0 228.0Q541 128 606.5 72.5Q672 17 776 17Z"/><path transform="translate(4689 0)" d="M324 0V39H544V1461H423Q343 1461 284.5 1428.0Q226 1395 186.0 1335.5Q146 1276 121.5 1195.5Q97 1115 86 1020H45V1500H1353V1020H1314Q1303 1115 1278.5 1195.5Q1254 1276 1214.0 1335.5Q1174 1395 1115.5 1428.0Q1057 1461 977 1461H855V39H1075V0Z"/><path transform="translate(6139 0)" d="M776 -20Q616 -20 490.0 38.0Q364 96 275.5 201.0Q187 306 141.0 446.0Q95 586 95 750Q95 914 144.0 1054.0Q193 1194 283.0 1299.0Q373 1404 498.0 1462.0Q623 1520 776 1520Q928 1520 1053.0 1462.0Q1178 1404 1268.0 1299.0Q1358 1194 1406.5 1054.0Q1455 914 1455 750Q1455 586 1409.0 446.0Q1363 306 1275.0 201.0Q1187 96 1061.0 38.0Q935 -20 776 -20ZM776 17Q880 17 944.5 72.5Q1009 128 1044.5 228.0Q1080 328 1092.5 461.5Q1105 595 1105 750Q1105 905 1089.5 1038.5Q1074 1172 1037.0 1272.0Q1000 1372 936.0 1428.0Q872 1484 776 1484Q679 1484 615.0 1428.0Q551 1372 514.0 1272.0Q477 1172 461.0 1038.5Q445 905 445 750Q445 595 458.0 461.5Q471 328 506.0 228.0Q541 128 606.5 72.5Q672 17 776 17Z"/><path transform="translate(7740 0)" d=""/><path transform="translate(8292 0)" d="M45 0V39H706Q787 39 850.5 84.5Q914 130 950.0 215.5Q986 301 986 420Q986 539 950.0 611.5Q914 684 850.5 717.0Q787 750 706 750H486V776H767Q923 776 1049.5 740.0Q1176 704 1251.0 622.0Q1326 540 1326 400Q1326 182 1178.5 91.0Q1031 0 767 0ZM226 18V1482H537V18ZM486 764V790H686Q757 790 816.5 820.0Q876 850 911.5 920.0Q947 990 947 1109Q947 1228 911.5 1306.0Q876 1384 816.5 1422.5Q757 1461 686 1461H45V1500H727Q976 1500 1121.5 1412.5Q1267 1325 1267 1130Q1267 943 1129.0 853.5Q991 764 727 764Z"/><path transform="translate(9764 0)" d="M776 -20Q616 -20 490.0 38.0Q364 96 275.5 201.0Q187 306 141.0 446.0Q95 586 95 750Q95 914 144.0 1054.0Q193 1194 283.0 1299.0Q373 1404 498.0 1462.0Q623 1520 776 1520Q928 1520 1053.0 1462.0Q1178 1404 1268.0 1299.0Q1358 1194 1406.5 1054.0Q1455 914 1455 750Q1455 586 1409.0 446.0Q1363 306 1275.0 201.0Q1187 96 1061.0 38.0Q935 -20 776 -20ZM776 17Q880 17 944.5 72.5Q1009 128 1044.5 228.0Q1080 328 1092.5 461.5Q1105 595 1105 750Q1105 905 1089.5 1038.5Q1074 1172 1037.0 1272.0Q1000 1372 936.0 1428.0Q872 1484 776 1484Q679 1484 615.0 1428.0Q551 1372 514.0 1272.0Q477 1172 461.0 1038.5Q445 905 445 750Q445 595 458.0 461.5Q471 328 506.0 228.0Q541 128 606.5 72.5Q672 17 776 17Z"/><path transform="translate(11365 0)" d="M776 -20Q616 -20 490.0 38.0Q364 96 275.5 201.0Q187 306 141.0 446.0Q95 586 95 750Q95 914 144.0 1054.0Q193 1194 283.0 1299.0Q373 1404 498.0 1462.0Q623 1520 776 1520Q928 1520 1053.0 1462.0Q1178 1404 1268.0 1299.0Q1358 1194 1406.5 1054.0Q1455 914 1455 750Q1455 586 1409.0 446.0Q1363 306 1275.0 201.0Q1187 96 1061.0 38.0Q935 -20 776 -20ZM776 17Q880 17 944.5 72.5Q1009 128 1044.5 228.0Q1080 328 1092.5 461.5Q1105 595 1105 750Q1105 905 1089.5 1038.5Q1074 1172 1037.0 1272.0Q1000 1372 936.0 1428.0Q872 1484 776 1484Q679 1484 615.0 1428.0Q551 1372 514.0 1272.0Q477 1172 461.0 1038.5Q445 905 445 750Q445 595 458.0 461.5Q471 328 506.0 228.0Q541 128 606.5 72.5Q672 17 776 17Z"/><path transform="translate(12966 0)" d="M324 0V39H544V1461H423Q343 1461 284.5 1428.0Q226 1395 186.0 1335.5Q146 1276 121.5 1195.5Q97 1115 86 1020H45V1500H1353V1020H1314Q1303 1115 1278.5 1195.5Q1254 1276 1214.0 1335.5Q1174 1395 1115.5 1428.0Q1057 1461 977 1461H855V39H1075V0Z"/><path transform="translate(14416 0)" d="M1566 1500V1461H1386V39H1566V0H896V39H1076V721H537V39H716V0H45V39H226V1461H45V1500H716V1461H537V759H1076V1461H896V1500Z"/></g></svg></div>
+<div class="stage"><div class="ticket" id="ticket">
+<svg class="bow" viewBox="0 0 160 92" aria-hidden="true"><defs><linearGradient id="silk" x2=".2" y2="1"><stop stop-color="#f582a8"/><stop offset=".34" stop-color="#fff2f5"/><stop offset=".55" stop-color="#ffb5d4"/><stop offset="1" stop-color="#d95283"/></linearGradient><g id="loop" fill="url(#silk)" stroke="#b44567" stroke-width=".7"><path d="M80 26C58 19 12 -19 10 16S25 59 79 34Q44 45 27 38Q20 26 80 26"/><path d="M80 27Q35 23 26 36Q27 47 80 33Z" fill="#b53c63"/><path d="M79 26C50 27 74 69 25 76L39 79L38 90Q68 86 79 26"/></g></defs><use href="#loop"/><use href="#loop" transform="translate(160)scale(-1 1)"/><rect x="71" y="20" width="18" height="18" rx="5" fill="url(#silk)" stroke="#ce6689"/></svg>
+<svg class="title" role="img" aria-label="Happy anniversary" viewBox="-60 -840 6791 1140"><g transform="scale(1 -1)"><path transform="translate(0 0)" d="M11 0Q8 0 8.0 6.0Q8 12 11 12Q42 12 59.0 17.0Q76 22 84.0 37.0Q92 52 97 81L179 544Q187 587 175.5 600.0Q164 613 118 613Q116 613 116.0 619.0Q116 625 118 625Q139 625 164.0 623.5Q189 622 218 622Q247 622 274.5 623.5Q302 625 321 625Q323 625 323.0 619.0Q323 613 321 613Q290 613 273.5 607.0Q257 601 249.5 586.0Q242 571 236 542L154 81Q147 38 157.0 25.0Q167 12 214 12Q217 12 217.0 6.0Q217 0 214 0Q194 0 167.5 1.0Q141 2 111 2Q82 2 56.5 1.0Q31 0 11 0ZM162 315 165 336H548L545 315ZM391 0Q389 0 389.0 6.0Q389 12 391 12Q423 12 439.0 17.0Q455 22 463.0 37.0Q471 52 476 81L557 542Q565 585 555.0 599.0Q545 613 498 613Q495 613 495.0 619.0Q495 625 498 625Q517 625 543.5 623.5Q570 622 598 622Q626 622 653.0 623.5Q680 625 700 625Q702 625 702.0 619.0Q702 613 700 613Q670 613 653.0 607.5Q636 602 628.0 587.5Q620 573 615 544L533 81Q526 38 537.5 25.0Q549 12 594 12Q597 12 597.0 6.0Q597 0 594 0Q575 0 549.0 1.0Q523 2 494 2Q465 2 438.0 1.0Q411 0 391 0Z"/><path transform="translate(661 0)" d="M81 -13Q48 -13 31.0 11.0Q14 35 21 91Q29 145 55.5 199.5Q82 254 120.5 299.0Q159 344 202.0 371.5Q245 399 284 399Q303 399 320.5 392.5Q338 386 351.0 370.5Q364 355 366 330L323 357Q336 359 352.5 373.5Q369 388 374 407Q376 410 381.5 409.0Q387 408 386 406L328 89Q318 31 343 31Q354 31 371.5 43.5Q389 56 409 77Q412 80 416.0 76.0Q420 72 417 69Q385 32 358.0 11.5Q331 -9 305 -9Q281 -9 274.0 13.0Q267 35 277 89L301 229L318 246Q288 170 248.0 111.5Q208 53 165.0 20.0Q122 -13 81 -13ZM117 36Q145 36 175.0 58.0Q205 80 232.5 115.5Q260 151 280.5 193.5Q301 236 309 277Q317 314 302.0 339.0Q287 364 250 364Q215 363 179.0 332.5Q143 302 115.0 251.5Q87 201 77 136Q70 86 79.5 61.0Q89 36 117 36Z"/><path transform="translate(1085 0)" d="M-57 -275Q-61 -276 -62.0 -270.0Q-63 -264 -59 -263Q-37 -259 -26.0 -253.0Q-15 -247 -9.0 -231.5Q-3 -216 2 -185L104 386Q104 389 111.0 395.0Q118 401 128.0 410.5Q138 420 146.0 432.0Q154 444 157 459Q159 463 164.0 462.0Q169 461 168 457L55 -178Q48 -219 59.5 -231.0Q71 -243 113 -238Q117 -236 118.5 -242.0Q120 -248 115 -249ZM145 -1Q108 -1 89.5 2.0Q71 5 57 8L67 60Q86 47 111.0 37.0Q136 27 173 27Q218 27 248.5 52.5Q279 78 298.0 121.5Q317 165 323 220Q328 254 324.0 285.5Q320 317 302.0 337.0Q284 357 243 357Q197 357 150.5 330.0Q104 303 42 256Q39 254 35.0 259.0Q31 264 35 265Q95 318 159.5 355.5Q224 393 285 393Q341 393 365.5 357.0Q390 321 380 253Q373 202 350.0 156.0Q327 110 294.5 74.5Q262 39 223.0 19.0Q184 -1 145 -1Z"/><path transform="translate(1482 0)" d="M-57 -275Q-61 -276 -62.0 -270.0Q-63 -264 -59 -263Q-37 -259 -26.0 -253.0Q-15 -247 -9.0 -231.5Q-3 -216 2 -185L104 386Q104 389 111.0 395.0Q118 401 128.0 410.5Q138 420 146.0 432.0Q154 444 157 459Q159 463 164.0 462.0Q169 461 168 457L55 -178Q48 -219 59.5 -231.0Q71 -243 113 -238Q117 -236 118.5 -242.0Q120 -248 115 -249ZM145 -1Q108 -1 89.5 2.0Q71 5 57 8L67 60Q86 47 111.0 37.0Q136 27 173 27Q218 27 248.5 52.5Q279 78 298.0 121.5Q317 165 323 220Q328 254 324.0 285.5Q320 317 302.0 337.0Q284 357 243 357Q197 357 150.5 330.0Q104 303 42 256Q39 254 35.0 259.0Q31 264 35 265Q95 318 159.5 355.5Q224 393 285 393Q341 393 365.5 357.0Q390 321 380 253Q373 202 350.0 156.0Q327 110 294.5 74.5Q262 39 223.0 19.0Q184 -1 145 -1Z"/><path transform="translate(1879 0)" d="M-18 -281Q-36 -281 -48.0 -271.5Q-60 -262 -58 -239Q-51 -213 -18 -213Q3 -213 23.5 -212.0Q44 -211 63.5 -205.5Q83 -200 101 -188Q123 -173 152.0 -136.5Q181 -100 213.0 -52.5Q245 -5 274.0 45.0Q303 95 323.5 139.0Q344 183 351 211Q358 240 356.0 264.0Q354 288 348.0 306.5Q342 325 337.0 339.5Q332 354 332 363Q332 378 342.0 387.0Q352 396 368 396Q389 396 397.5 381.0Q406 366 406 341Q406 305 390.0 254.5Q374 204 346.5 145.0Q319 86 283.5 26.5Q248 -33 208.5 -88.5Q169 -144 128.0 -187.0Q87 -230 49.5 -255.5Q12 -281 -18 -281ZM182 -113Q188 108 157.5 229.5Q127 351 69 351Q56 351 42.5 343.0Q29 335 19 314Q17 310 11.5 311.5Q6 313 7 317Q26 355 49.0 375.0Q72 395 100 395Q135 395 162.0 361.0Q189 327 206.0 267.5Q223 208 230.0 130.5Q237 53 232 -35Z"/><path transform="translate(2312 0)" d=""/><path transform="translate(2536 0)" d="M81 -13Q48 -13 31.0 11.0Q14 35 21 91Q29 145 55.5 199.5Q82 254 120.5 299.0Q159 344 202.0 371.5Q245 399 284 399Q303 399 320.5 392.5Q338 386 351.0 370.5Q364 355 366 330L323 357Q336 359 352.5 373.5Q369 388 374 407Q376 410 381.5 409.0Q387 408 386 406L328 89Q318 31 343 31Q354 31 371.5 43.5Q389 56 409 77Q412 80 416.0 76.0Q420 72 417 69Q385 32 358.0 11.5Q331 -9 305 -9Q281 -9 274.0 13.0Q267 35 277 89L301 229L318 246Q288 170 248.0 111.5Q208 53 165.0 20.0Q122 -13 81 -13ZM117 36Q145 36 175.0 58.0Q205 80 232.5 115.5Q260 151 280.5 193.5Q301 236 309 277Q317 314 302.0 339.0Q287 364 250 364Q215 363 179.0 332.5Q143 302 115.0 251.5Q87 201 77 136Q70 86 79.5 61.0Q89 36 117 36Z"/><path transform="translate(2960 0)" d="M337 -9Q311 -9 304.5 13.0Q298 35 308 89L337 248Q360 360 300 360Q268 360 233.0 319.0Q198 278 166.5 199.0Q135 120 114 7L102 8Q123 125 158.0 213.0Q193 301 238.5 350.0Q284 399 333 399Q376 399 390.5 368.0Q405 337 391 267L358 89Q353 59 358.0 45.0Q363 31 375 31Q386 31 403.0 43.5Q420 56 441 77Q444 81 448.5 77.0Q453 73 449 69Q417 32 390.0 11.5Q363 -9 337 -9ZM82 -8Q68 -8 63.5 -6.5Q59 -5 59 -2Q59 2 64.5 25.0Q70 48 74 74L115 297Q125 356 98 356Q87 356 69.0 344.0Q51 332 29 310Q26 306 21.5 310.5Q17 315 21 318Q55 357 83.5 376.0Q112 395 138 395Q162 395 168.5 373.5Q175 352 166 299L114 7Q112 -8 82 -8Z"/><path transform="translate(3415 0)" d="M337 -9Q311 -9 304.5 13.0Q298 35 308 89L337 248Q360 360 300 360Q268 360 233.0 319.0Q198 278 166.5 199.0Q135 120 114 7L102 8Q123 125 158.0 213.0Q193 301 238.5 350.0Q284 399 333 399Q376 399 390.5 368.0Q405 337 391 267L358 89Q353 59 358.0 45.0Q363 31 375 31Q386 31 403.0 43.5Q420 56 441 77Q444 81 448.5 77.0Q453 73 449 69Q417 32 390.0 11.5Q363 -9 337 -9ZM82 -8Q68 -8 63.5 -6.5Q59 -5 59 -2Q59 2 64.5 25.0Q70 48 74 74L115 297Q125 356 98 356Q87 356 69.0 344.0Q51 332 29 310Q26 306 21.5 310.5Q17 315 21 318Q55 357 83.5 376.0Q112 395 138 395Q162 395 168.5 373.5Q175 352 166 299L114 7Q112 -8 82 -8Z"/><path transform="translate(3870 0)" d="M109 -9Q85 -9 77.0 12.0Q69 33 80 89L121 297Q132 356 104 356Q93 356 74.5 344.0Q56 332 35 310Q32 306 27.5 310.5Q23 315 27 318Q61 357 89.0 376.0Q117 395 143 395Q168 395 175.0 373.5Q182 352 171 299L131 89Q125 59 130.0 45.0Q135 31 147 31Q158 31 176.0 42.5Q194 54 215 75Q219 79 223.0 75.0Q227 71 223 67Q190 30 162.5 10.5Q135 -9 109 -9ZM172 513Q152 513 140.5 524.0Q129 535 129 556Q129 575 140.5 586.0Q152 597 172 597Q193 597 203.5 586.0Q214 575 214 556Q214 513 172 513Z"/><path transform="translate(4107 0)" d="M185 -13Q152 -13 130.0 7.5Q108 28 99.5 60.0Q91 92 95 125Q102 170 125.5 218.0Q149 266 169 310Q175 324 172.5 330.0Q170 336 159 336H108Q82 336 69.0 332.0Q56 328 48.0 317.0Q40 306 33 283Q31 279 25.5 281.0Q20 283 22 288Q37 331 48.0 352.0Q59 373 75.5 380.0Q92 387 121 387H210Q219 387 220.5 385.0Q222 383 218 375Q195 322 174.0 262.5Q153 203 147 157Q139 100 158.5 68.0Q178 36 213 36Q243 36 272.5 55.5Q302 75 325.5 111.0Q349 147 361 195Q373 240 369.5 266.0Q366 292 356.5 305.0Q347 318 340 324Q335 329 325.5 338.5Q316 348 316 362Q316 381 329.5 388.5Q343 396 355 396Q378 396 388.0 373.5Q398 351 399.5 316.5Q401 282 396 245Q388 186 365.5 138.5Q343 91 312.0 57.0Q281 23 248.0 5.0Q215 -13 185 -13Z"/><path transform="translate(4529 0)" d="M155 -12Q102 -12 71.5 16.0Q41 44 31.5 89.0Q22 134 32 185Q38 222 58.5 260.5Q79 299 110.0 330.0Q141 361 179.0 380.0Q217 399 260 399Q297 399 314.5 384.5Q332 370 328 345Q323 321 300.0 299.0Q277 277 241.0 259.5Q205 242 160.5 229.0Q116 216 68 211L70 224Q147 235 199.5 259.5Q252 284 261 324Q268 351 252.0 361.5Q236 372 216 372Q182 372 157.0 351.0Q132 330 116.0 295.0Q100 260 93 218Q82 162 90.5 118.0Q99 74 125.0 48.0Q151 22 193 22Q217 22 243.0 29.0Q269 36 294 55Q297 57 300.5 53.0Q304 49 301 46Q263 15 227.0 1.5Q191 -12 155 -12Z"/><path transform="translate(4862 0)" d="M111 7 101 8Q109 53 123.5 105.5Q138 158 157.0 209.0Q176 260 198.0 302.0Q220 344 243.0 369.5Q266 395 289 395Q303 395 316.0 387.5Q329 380 337.5 368.0Q346 356 343 341Q340 328 331.5 321.0Q323 314 311 314Q296 314 288.5 322.0Q281 330 275.5 338.5Q270 347 260 347Q246 347 229.0 323.5Q212 300 194.0 261.5Q176 223 159.5 177.5Q143 132 130.0 87.0Q117 42 111 7ZM79 -8Q65 -8 61.0 -6.5Q57 -5 57 -2Q57 2 62.5 26.5Q68 51 72 74L105 259Q113 299 111.0 319.5Q109 340 102.0 348.0Q95 356 87 356Q73 356 57.0 344.0Q41 332 26 319Q24 316 20.0 320.0Q16 324 18 327Q48 361 74.0 378.0Q100 395 126 395Q144 395 154.0 383.5Q164 372 165.0 343.0Q166 314 156 261L111 7Q108 -8 79 -8Z"/><path transform="translate(5192 0)" d="M101 -11Q63 -11 35.0 7.0Q7 25 11 51Q13 65 22.0 72.0Q31 79 41 79Q54 79 60.5 68.5Q67 58 74.0 45.0Q81 32 94.0 21.5Q107 11 131 11Q158 11 174.5 26.0Q191 41 195 72Q199 103 186.0 125.5Q173 148 150.5 166.0Q128 184 106.5 202.5Q85 221 72.5 244.0Q60 267 66 298Q72 329 92.5 351.0Q113 373 141.5 384.5Q170 396 199 396Q235 396 259.0 381.5Q283 367 280 346Q277 332 267.5 325.5Q258 319 249 319Q235 319 227.0 327.0Q219 335 211.5 346.0Q204 357 193.5 365.5Q183 374 163 374Q144 374 129.0 364.0Q114 354 111 334Q106 304 119.5 282.0Q133 260 155.0 241.0Q177 222 199.0 202.5Q221 183 233.5 159.0Q246 135 241 103Q236 74 216.5 47.5Q197 21 167.0 5.0Q137 -11 101 -11Z"/><path transform="translate(5484 0)" d="M81 -13Q48 -13 31.0 11.0Q14 35 21 91Q29 145 55.5 199.5Q82 254 120.5 299.0Q159 344 202.0 371.5Q245 399 284 399Q303 399 320.5 392.5Q338 386 351.0 370.5Q364 355 366 330L323 357Q336 359 352.5 373.5Q369 388 374 407Q376 410 381.5 409.0Q387 408 386 406L328 89Q318 31 343 31Q354 31 371.5 43.5Q389 56 409 77Q412 80 416.0 76.0Q420 72 417 69Q385 32 358.0 11.5Q331 -9 305 -9Q281 -9 274.0 13.0Q267 35 277 89L301 229L318 246Q288 170 248.0 111.5Q208 53 165.0 20.0Q122 -13 81 -13ZM117 36Q145 36 175.0 58.0Q205 80 232.5 115.5Q260 151 280.5 193.5Q301 236 309 277Q317 314 302.0 339.0Q287 364 250 364Q215 363 179.0 332.5Q143 302 115.0 251.5Q87 201 77 136Q70 86 79.5 61.0Q89 36 117 36Z"/><path transform="translate(5908 0)" d="M111 7 101 8Q109 53 123.5 105.5Q138 158 157.0 209.0Q176 260 198.0 302.0Q220 344 243.0 369.5Q266 395 289 395Q303 395 316.0 387.5Q329 380 337.5 368.0Q346 356 343 341Q340 328 331.5 321.0Q323 314 311 314Q296 314 288.5 322.0Q281 330 275.5 338.5Q270 347 260 347Q246 347 229.0 323.5Q212 300 194.0 261.5Q176 223 159.5 177.5Q143 132 130.0 87.0Q117 42 111 7ZM79 -8Q65 -8 61.0 -6.5Q57 -5 57 -2Q57 2 62.5 26.5Q68 51 72 74L105 259Q113 299 111.0 319.5Q109 340 102.0 348.0Q95 356 87 356Q73 356 57.0 344.0Q41 332 26 319Q24 316 20.0 320.0Q16 324 18 327Q48 361 74.0 378.0Q100 395 126 395Q144 395 154.0 383.5Q164 372 165.0 343.0Q166 314 156 261L111 7Q108 -8 79 -8Z"/><path transform="translate(6238 0)" d="M-18 -281Q-36 -281 -48.0 -271.5Q-60 -262 -58 -239Q-51 -213 -18 -213Q3 -213 23.5 -212.0Q44 -211 63.5 -205.5Q83 -200 101 -188Q123 -173 152.0 -136.5Q181 -100 213.0 -52.5Q245 -5 274.0 45.0Q303 95 323.5 139.0Q344 183 351 211Q358 240 356.0 264.0Q354 288 348.0 306.5Q342 325 337.0 339.5Q332 354 332 363Q332 378 342.0 387.0Q352 396 368 396Q389 396 397.5 381.0Q406 366 406 341Q406 305 390.0 254.5Q374 204 346.5 145.0Q319 86 283.5 26.5Q248 -33 208.5 -88.5Q169 -144 128.0 -187.0Q87 -230 49.5 -255.5Q12 -281 -18 -281ZM182 -113Q188 108 157.5 229.5Q127 351 69 351Q56 351 42.5 343.0Q29 335 19 314Q17 310 11.5 311.5Q6 313 7 317Q26 355 49.0 375.0Q72 395 100 395Q135 395 162.0 361.0Q189 327 206.0 267.5Q223 208 230.0 130.5Q237 53 232 -35Z"/></g></svg><span class="eyebrow">♡</span></div>
+<div id="pay" hidden><div class="eyebrow">Insert a token</div><div id="slot"></div><button id="coin" aria-label="핑크 코인 넣기">♡<span>AMOUR</span></button><p>코인을 누르거나<br>위쪽 투입구에 넣어주세요</p></div></div>
+<button class="hot" id="enter">STEP INSIDE</button><button id="close" hidden class="flat">처음으로</button></div></div>
+</section>
+<section id="choose" hidden><div class="eyebrow">01 / Format</div><h2>Choose your frame</h2>사진을 몇 장 담을까요?<div id="layouts"></div><button class="flat" id="homeBtn">입장 화면으로</button></section>
+<section id="shoot" hidden><div class="eyebrow" id="format"></div>
+<div class="camera"><video autoplay playsinline muted id="video"></video><div id="count"></div><div id="camMsg"></div></div>
+<div class="row"><select id="mode" aria-label="촬영 방식"><option value="manual">직접 셔터</option><option value="timer">매 장 10초</option></select><button id="start" class="hot">셔터</button><button id="retry" hidden>카메라 다시 켜기</button></div>
+<div class="row"><button id="album">앨범에서 추가</button><input type="file" multiple accept="image/*" id="upload" hidden><button id="clear" class="flat">사진 비우기</button></div>
+<p id="notice" role="status"></p><p id="status"></p><div id="thumbs"></div><p class="note">번호 순으로 담겨요. 선택을 풀고 원하는 순서로 다시 눌러주세요.</p>
+<button id="next" class="hot">꾸미기</button><button id="layoutBack" class="flat">컷 다시 선택</button></section>
+<section id="edit" hidden><div class="eyebrow">03 / Studio</div><h2>Make it yours</h2>
+<canvas id="preview" aria-label="사진 미리보기"></canvas>
+<div class="row"><button id="zoom" class="flat">크게 보기</button><button id="print" class="hot">인화하기</button></div>
+<div class="row">테두리<button id="white">흰색</button><button id="black">검정</button><input id="frame" type="color" value="#ffffff" aria-label="테두리 색상"></div>
+<div class="row" id="filters"></div>
+<details id="addPanel"><summary>이모지 · 문구 추가</summary>
+<div class="row"><input id="emoji" placeholder="🎀  🤍  🧸" aria-label="이모지"><button id="addEmoji">스티커 추가</button></div>
+<textarea id="words" rows="2" placeholder="문구를 입력하세요" aria-label="문구"></textarea>
+<div class="row"><small id="chars">0 / 100자</small><button id="addText">문구 추가</button></div></details>
+<div id="controls" hidden><p class="note">사진 위에서 끌어 옮기세요. 점선은 저장되지 않아요.</p>
+<div class="row"><select id="layers" aria-label="장식 선택"></select><button id="remove">선택 삭제</button></div>
+<label>크기<input type="range" min="12" max="260" id="size"></label>
+<label>회전<input type="range" min="-180" max="180" id="rotation"></label>
+<div class="row"><input type="color" id="ink" aria-label="글자색"><select id="font" aria-label="글꼴"><option value="serif">명조</option><option value="sans-serif">고딕</option><option value="cursive">손글씨</option><option value="monospace">타자기</option></select></div></div>
+<p id="editMsg" role="status"></p><button id="back" class="flat">사진 선택으로</button></section>
+<section id="printing" hidden><h2>Printing…</h2><progress id="progress" max="100" value="0"></progress><p>사진을 인화하고 있어요.</p></section>
+<section id="done" hidden><div class="eyebrow">04 / Keepsake</div><h2>With love</h2><div class="mouth"></div><img id="result" alt="완성된 사진">
+<div class="row"><button class="hot" id="share">공유 · 사진에 저장</button><button id="save">JPG 다운로드</button></div><p class="note" id="saveHelp"></p>
+<button id="revise">다시 꾸미기</button><button class="flat" id="again">다시 찍기</button><p class="note">다시 찍으면 저장하지 않은 사진은 즉시 사라져요.</p></section>
+<p class="note">사진은 이 기기에서만 처리해요.<br>새로고침하거나 페이지를 나가면 작업이 사라져요.</p>
+</main><script>
+'use strict';
+const $=id=>document.getElementById(id), wait=t=>new Promise(r=>setTimeout(r,t));
+const video=$('video'), cv=$('preview'), ctx=cv.getContext('2d');
+function canvas(w,h){let c=document.createElement('canvas');c.width=w;c.height=h;return c}
+const base=canvas(1,1), bg=base.getContext('2d');
+let screenId='home',layout=[2,1],photos=[],chosen=[],decor=[],selected=-1,filter='컬러',drag=null;
+let stream=null,epoch=0,cameraId=0,job=0,busy='',output=null,file=null,autoPick=true;
+const needed=()=>layout[0]*layout[1], limit=()=>needed()+2;
+function page(id){
+ screenId=id;for(const s of document.querySelectorAll('section'))s.hidden=s.id!==id;
+ window.scrollTo(0,0)
+}
+function stopCamera(){
+ cameraId++;if(stream)stream.getTracks().forEach(t=>t.stop());
+ stream=null;video.srcObject=null;
+}
+function cancel(){
+ job++;busy='';$('count').textContent='';$('upload').value='';
+}
+function revoke(){
+ $('result').removeAttribute('src');if(output)URL.revokeObjectURL(output);output=file=null
+}
+function wipe(){
+ epoch++;cancel();stopCamera();revoke();
+ for(const c of [...photos,cv,base,...$('thumbs').querySelectorAll('canvas')])c.width=c.height=1;
+ photos=[];chosen=[];decor=[];drag=null;selected=-1;autoPick=true;filter='컬러';
+ $('thumbs').replaceChildren();$('layers').replaceChildren();
+ for(const id of ['words','emoji'])$(id).value='';
+ for(const id of ['notice','editMsg','status','camMsg','saveHelp'])$(id).textContent='';
+ $('controls').hidden=true;$('addPanel').open=false;$('chars').textContent='0 / 100자';
+ $('frame').value='#ffffff';$('ink').value='#442330';$('font').selectedIndex=0;
+ cv.classList.remove('zoom');$('zoom').textContent='크게 보기'
+}
+let paying=false,coinDrag=null,paymentId=0;
+function home(){
+ $('home').classList.remove('open');$('ticket').hidden=false;
+ $('close').hidden=$('pay').hidden=true;$('enter').hidden=false;paymentId++;paying=false;coinDrag=null;$('coin').style.cssText='';page('home')
+}
+$('enter').onclick=()=>{
+ $('home').classList.add('open');$('ticket').hidden=$('enter').hidden=true;$('pay').hidden=$('close').hidden=false
+};
+$('homeBtn').onclick=$('close').onclick=home;
+const coin=$('coin'),slot=$('slot');
+async function pay(){
+ if(paying||screenId!=='home'||$('pay').hidden)return;
+ paying=true;let action=++paymentId,e=epoch,a=slot.getBoundingClientRect();
+ coin.style.transition='transform .44s ease-in,opacity .44s';
+ coin.style.transform='translateY('+(a.top+a.height/2-(a.top-slot.offsetTop+coin.offsetTop+coin.offsetHeight/2))+'px) scale(.6,.04)';
+ coin.style.opacity=0;await wait(460);if(e===epoch&&paying&&action===paymentId)page('choose')
+}
+let suppress=0;
+coin.onclick=e=>{if(!e.detail||performance.now()>suppress)pay()};
+coin.onpointerdown=e=>{
+ if(paying||coinDrag)return;
+ coin.style.transition='none';coin.setPointerCapture(e.pointerId);coinDrag={id:e.pointerId,x:e.clientX,y:e.clientY}
+};
+coin.onpointermove=e=>{
+ if(coinDrag?.id===e.pointerId)coin.style.transform='translate('+(e.clientX-coinDrag.x)+'px,'+(e.clientY-coinDrag.y)+'px)'
+};
+coin.onpointerup=coin.onpointercancel=e=>{
+ if(coinDrag?.id!==e.pointerId)return;
+ const a=slot.getBoundingClientRect(),tap=Math.hypot(e.clientX-coinDrag.x,e.clientY-coinDrag.y)<12;
+ coinDrag=null;suppress=performance.now()+600;
+ if(e.type==='pointerup'&&(tap||Math.abs(e.clientX-a.left-a.width/2)<80&&Math.abs(e.clientY-a.top)<52))pay();
+ else coin.style.cssText=''
+};
+for(const [c,r] of [[2,1],[1,2],[3,1],[1,3],[4,1],[1,4],[2,2]]){
+ const b=document.createElement('button'),name=c*r+'컷 · '+(c===r?'2 × 2':c===1?'세로':'가로');
+ b.innerHTML='<span class="strip" style="grid-template-columns:repeat('+c+',1fr)">'+'<i></i>'.repeat(c*r)+'</span>'+name;
+ b.onclick=()=>{layout=[c,r];$('format').textContent='02 / '+name;page('shoot');syncShots();if(photos.length<limit())openCamera()};
+ $('layouts').append(b)
+}
+const ready=()=>!!stream&&video.readyState>=2&&video.videoWidth>0&&!video.paused;
+function syncShots(){
+ const timer=busy==='timer',full=photos.length>=limit();
+ if(full&&stream)stopCamera();
+ document.querySelector('.camera').hidden=full&&!timer;
+ if(full){$('retry').hidden=true;$('camMsg').textContent='사진을 모두 담았어요. 아래에서 순서를 골라주세요.'}
+ $('mode').disabled=!!busy||full;
+ $('start').disabled=!timer&&(!!busy||!ready()||full);
+ $('start').textContent=timer?'촬영 중지':full?'촬영 완료':$('mode').value==='manual'?'셔터':'10초 시작';
+ $('album').disabled=!!busy||full;$('clear').disabled=!!busy||!photos.length;
+ $('next').disabled=!!busy||chosen.length!==needed();
+ $('status').textContent='사진 '+photos.length+' / '+limit()+'장　·　선택 '+chosen.length+' / '+needed()+'장';
+ for(const [i,b] of Array.from($('thumbs').children).entries()){
+  b.disabled=!!busy;let order=chosen.indexOf(i)+1;
+  b.setAttribute('aria-pressed',String(!!order));b.lastChild.hidden=!order;b.lastChild.textContent=order||''
+ }
+}
+$('mode').onchange=syncShots;
+async function openCamera(){
+ stopCamera();const id=cameraId;
+ $('camMsg').textContent='카메라를 준비하고 있어요';$('retry').hidden=true;syncShots();
+ let incoming;
+ try{
+  if(!navigator.mediaDevices?.getUserMedia)throw Error('https');
+  incoming=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:'user'},width:{ideal:1600},height:{ideal:1200}}});
+  if(id!==cameraId||screenId!=='shoot'||photos.length>=limit()){incoming.getTracks().forEach(t=>t.stop());return}
+  stream=incoming;video.srcObject=stream;
+  stream.getVideoTracks()[0].onended=()=>{if(id===cameraId)pauseCamera()};
+  await video.play();if(id!==cameraId)return;
+  $('camMsg').textContent='';syncShots()
+ }catch(err){
+  if(id!==cameraId||photos.length>=limit())return;
+  stopCamera();$('retry').hidden=false;
+  $('camMsg').textContent=err.message==='https'?'HTTPS 주소에서 열거나 앨범을 사용해 주세요.':'카메라 권한을 확인하거나 앨범을 이용해 주세요.';
+  syncShots()
+ }
+}
+video.onplaying=video.onloadeddata=()=>{if(screenId==='shoot')syncShots()};
+video.onpause=()=>{if(stream&&screenId==='shoot'&&video.paused)pauseCamera()};
+function pauseCamera(){
+ if(busy==='timer'||busy==='manual')cancel();
+ stopCamera();$('retry').hidden=false;$('camMsg').textContent='카메라가 멈췄어요. 다시 켜주세요.';syncShots()
+}
+$('retry').onclick=openCamera;
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&screenId==='shoot')pauseCamera()});
+window.addEventListener('pagehide',()=>{wipe();home()});
+function crop(src,mirror=false){
+ const w=src.videoWidth||src.naturalWidth||src.width,h=src.videoHeight||src.naturalHeight||src.height;
+ if(!w||!h)throw Error('empty');
+ const k=Math.min(w/4,h/3),c=canvas(960,720),x=c.getContext('2d');
+ x.fillStyle='white';x.fillRect(0,0,960,720);if(mirror)x.setTransform(-1,0,0,1,960,0);
+ x.drawImage(src,(w-4*k)/2,(h-3*k)/2,4*k,3*k,0,0,960,720);return c
+}
+function appendPhoto(c){
+ if(photos.length>=limit())return;
+ const i=photos.push(c)-1;if(autoPick&&chosen.length<needed())chosen.push(i);
+ let b=document.createElement('button'),t=canvas(216,162);t.getContext('2d').drawImage(c,0,0,216,162);
+ b.append(t,document.createElement('b'));b.setAttribute('aria-label',(i+1)+'번 사진');
+ b.onclick=()=>{
+  if(busy)return;$('notice').textContent='';
+  if(chosen.includes(i))chosen=chosen.filter(v=>v!==i);
+  else if(chosen.length<needed())chosen.push(i);
+  else{$('notice').textContent='먼저 번호가 있는 사진을 눌러 선택을 풀어주세요.';return}
+  autoPick=false;syncShots()
+ };
+ $('thumbs').append(b);syncShots()
+}
+$('start').onclick=async()=>{
+ if(busy==='timer'){cancel();syncShots();return}
+ if(busy||!ready()||photos.length>=limit())return;
+ const id=++job;busy=$('mode').value;$('notice').textContent='';syncShots();
+ try{
+  do{
+   if(busy==='timer')for(let n=10;n>0;n--){
+    $('count').textContent=n;await wait(1000);if(id!==job)return
+   }
+   if(!ready()||document.hidden)throw Error();
+   appendPhoto(crop(video,true));$('count').textContent='✧';await wait(220);if(id!==job)return
+  }while(busy==='timer'&&photos.length<limit())
+ }catch{if(id===job)pauseCamera()}
+ finally{if(id===job){cancel();syncShots()}}
+};
+$('album').onclick=()=>$('upload').click();
+async function readPhoto(f,id){
+ if(window.createImageBitmap){
+  try{let im=await createImageBitmap(f);try{return job===id?crop(im):null}finally{im.close()}}catch{}
+ }
+ if(id!==job)return null;
+ const url=URL.createObjectURL(f),im=new Image();
+ try{im.src=url;await im.decode();return id===job?crop(im):null}
+ finally{URL.revokeObjectURL(url);im.removeAttribute('src')}
+}
+$('upload').onchange=async e=>{
+ const files=Array.from(e.target.files);e.target.value='';
+ if(busy||!files.length||screenId!=='shoot')return;
+ const id=++job;busy='album';syncShots();$('notice').textContent='사진을 읽는 중이에요…';
+ let bad=0,seen=0;
+ try{for(const f of files){
+  if(photos.length>=limit())break;
+  seen++;try{let c=await readPhoto(f,id);if(id!==job)return;if(c)appendPhoto(c)}catch{bad++}
+  if(id!==job)return
+ }}finally{if(id===job){
+  $('notice').textContent=(bad?bad+'장 읽기 실패. JPG나 PNG로 시도해 주세요. ':'')+(seen<files.length?'최대 '+limit()+'장까지만 담았어요.':'');
+  cancel();syncShots()
+ }}
+};
+function discard(toLayout){
+ if((photos.length||busy)&&!confirm('촬영과 작업을 중단하고 현재 사진을 모두 비울까요?'))return;
+ wipe();if(toLayout)page('choose');else{syncShots();openCamera()}
+}
+$('layoutBack').onclick=()=>discard(true);$('clear').onclick=()=>discard(false);
+$('next').onclick=()=>{
+ if(busy||chosen.length!==needed())return;
+ stopCamera();page('edit');build()
+};
+$('back').onclick=()=>{page('shoot');syncShots();if(photos.length<limit())openCamera()};
+for(const name of ['컬러','흑백','후지필름','코닥필름']){
+ let b=document.createElement('button');b.textContent=name;b.onclick=()=>{filter=name;build()};$('filters').append(b)
+}
+function build(){
+ const [c,r]=layout;
+ cv.width=base.width=c*672+32;cv.height=base.height=r*512+32;
+ for(const b of $('filters').children)b.setAttribute('aria-pressed',String(b.textContent===filter));
+ bg.clearRect(0,0,base.width,base.height);
+ chosen.forEach((idx,i)=>{
+  const x=32+i%c*672,y=32+Math.floor(i/c)*512;
+  bg.drawImage(photos[idx],x,y,640,480);
+  if(filter==='컬러')return;
+  const image=bg.getImageData(x,y,640,480),a=image.data;
+  for(let j=0;j<a.length;j+=4){
+   let R=a[j],G=a[j+1],B=a[j+2],L=.299*R+.587*G+.114*B;
+   if(filter==='흑백')a[j]=a[j+1]=a[j+2]=1.1*L-12;
+   else if(filter==='후지필름'){a[j]=.8*R+.11*L+12;a[j+1]=.85*G+.11*L+14;a[j+2]=.83*B+.11*L+15}
+   else{a[j]=1.04*R+.02*L+6;a[j+1]=G+.01*L+2;a[j+2]=.91*B+2}
+  }
+  bg.putImageData(image,x,y)
+ });draw()
+}
+$('frame').oninput=()=>draw();
+$('white').onclick=()=>{$('frame').value='#ffffff';draw()};
+$('black').onclick=()=>{$('frame').value='#000000';draw()};
+$('zoom').onclick=()=>{$('zoom').textContent=cv.classList.toggle('zoom')?'작게 보기':'크게 보기'};
+const segmenter=typeof Intl.Segmenter==='function'?new Intl.Segmenter('ko',{granularity:'grapheme'}):null;
+const chars=s=>segmenter?Array.from(segmenter.segment(s),v=>v.segment):Array.from(s);
+function trimText(){
+ const a=chars($('words').value);if(a.length>100)$('words').value=a.slice(0,100).join('');
+ $('chars').textContent=Math.min(a.length,100)+' / 100자'
+}
+$('words').oninput=e=>{if(!e.isComposing)trimText()};$('words').oncompositionend=trimText;
+function draw(mark=true){
+ const w=cv.width,h=cv.height;
+ ctx.fillStyle=$('frame').value;ctx.fillRect(0,0,w,h);ctx.drawImage(base,0,0);
+ decor.forEach((d,i)=>{
+  ctx.save();ctx.font=d.size+'px '+d.font;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle=d.color;
+  let lines=[],line='';
+  for(const s of chars(d.text)){
+   if(s==='\n'){lines.push(line);line='';continue}
+   if(line&&ctx.measureText(line+s).width>w*.92){lines.push(line);line=''}
+   line+=s
+  }
+  lines.push(line);
+  const W=Math.max(d.size,...lines.map(l=>ctx.measureText(l).width))+10,H=lines.length*d.size*1.28+10;
+  const angle=d.rot*Math.PI/180,C=Math.abs(Math.cos(angle)),S=Math.abs(Math.sin(angle));
+  const scale=Math.min(1,(w-6)/(W*C+H*S),(h-6)/(W*S+H*C));
+  d.w=W*scale;d.h=H*scale;
+  let dx=(d.w*C+d.h*S)/2,dy=(d.w*S+d.h*C)/2;
+  d.x=Math.min(1-dx/w,Math.max(dx/w,d.x));d.y=Math.min(1-dy/h,Math.max(dy/h,d.y));
+  ctx.translate(d.x*w,d.y*h);ctx.rotate(angle);
+  ctx.save();ctx.scale(scale,scale);
+  lines.forEach((l,j)=>ctx.fillText(l,0,(j-(lines.length-1)/2)*d.size*1.28));ctx.restore();
+  if(mark&&i===selected){ctx.lineWidth=3;ctx.strokeStyle='#fff';ctx.strokeRect(-d.w/2,-d.h/2,d.w,d.h);
+   ctx.setLineDash([8,6]);ctx.strokeStyle='#9a2858';ctx.strokeRect(-d.w/2,-d.h/2,d.w,d.h)}
+  ctx.restore()
+ })
+}
+function syncDecor(){
+ const d=decor[selected];$('controls').hidden=!d;$('layers').replaceChildren();
+ decor.forEach((v,i)=>$('layers').add(new Option((i+1)+' · '+chars(v.text).slice(0,10).join(''),i)));
+ if(!d)return;
+ $('layers').value=selected;$('size').value=d.size;$('rotation').value=d.rot;$('font').value=d.font;$('ink').value=d.color
+}
+function add(id){
+ let t=$(id).value.trim();if(!t)return;
+ if(id==='emoji'&&chars(t).length>12){$('editMsg').textContent='스티커는 한 번에 12개까지 넣을 수 있어요.';return}
+ $('editMsg').textContent='';
+ decor.push({text:t,x:.5,y:.5,size:id==='emoji'?110:54,rot:0,color:$('ink').value,font:$('font').value});
+ selected=decor.length-1;$(id).value='';trimText();$('addPanel').open=false;syncDecor();draw();
+ cv.scrollIntoView({block:'center'})
+}
+$('addEmoji').onclick=()=>add('emoji');$('addText').onclick=()=>{trimText();add('words')};
+$('layers').onchange=()=>{selected=+$('layers').value;syncDecor();draw()};
+$('remove').onclick=()=>{if(selected>=0)decor.splice(selected,1);selected=decor.length-1;syncDecor();draw()};
+for(const [id,key] of [['size','size'],['rotation','rot'],['font','font'],['ink','color']]){
+ $(id).oninput=()=>{if(decor[selected]){decor[selected][key]=id==='size'||id==='rotation'?+$(id).value:$(id).value;draw()}}
+}
+function point(e){const b=cv.getBoundingClientRect();return [(e.clientX-b.left)/b.width,(e.clientY-b.top)/b.height]}
+cv.onpointerdown=e=>{
+ if(drag)return;const [x,y]=point(e);
+ for(let i=decor.length-1;i>=0;i--){
+  const d=decor[i],dx=(x-d.x)*cv.width,dy=(y-d.y)*cv.height,a=d.rot*Math.PI/180,C=Math.cos(a),S=Math.sin(a);
+  if(Math.abs(dx*C+dy*S)<=d.w/2+10&&Math.abs(dy*C-dx*S)<=d.h/2+10){
+   selected=i;drag={id:e.pointerId,x:x-d.x,y:y-d.y};cv.setPointerCapture(e.pointerId);syncDecor();draw();break
+  }
+ }
+};
+cv.onpointermove=e=>{
+ if(drag?.id!==e.pointerId)return;const [x,y]=point(e);
+ decor[selected].x=x-drag.x;decor[selected].y=y-drag.y;draw()
+};
+cv.onpointerup=cv.onpointercancel=cv.onlostpointercapture=e=>{if(drag?.id===e.pointerId)drag=null};
+$('print').onclick=async()=>{
+ const id=epoch;drag=null;draw(false);page('printing');$('progress').value=0;
+ try{
+  const blob=await new Promise(r=>cv.toBlob(r,'image/jpeg',.96));
+  if(id!==epoch)return;if(!blob)throw Error();
+  revoke();file=new File([blob],'maison-'+Date.now()+'.jpg',{type:'image/jpeg'});output=URL.createObjectURL(file);
+  for(let i=1;i<=25;i++){await wait(64);if(id!==epoch)return;$('progress').value=i*4}
+  $('result').src=output;$('share').hidden=true;
+  try{$('share').hidden=!(navigator.share&&navigator.canShare?.({files:[file]}))}catch{}
+  $('saveHelp').textContent=$('share').hidden?'사진을 길게 눌러 저장하거나 JPG를 다운로드하세요.':'아이폰에서는 공유 메뉴에서 ‘이미지 저장’을 선택하세요.';
+  page('done')
+ }catch{if(id===epoch){revoke();page('edit');draw();$('editMsg').textContent='인화에 실패했어요. 다시 시도해 주세요.'}}
+};
+$('save').onclick=()=>{
+ if(!output)return;let a=document.createElement('a');a.href=output;a.download=file.name;document.body.append(a);a.click();a.remove()
+};
+$('share').onclick=async()=>{
+ if(!file)return;const id=epoch;
+ try{await navigator.share({files:[file]})}catch(e){if(id===epoch&&e.name!=='AbortError')$('saveHelp').textContent='사진을 길게 누르거나 JPG 다운로드를 이용해 주세요.'}
+};
+$('revise').onclick=()=>{revoke();page('edit');draw()};
+$('again').onclick=()=>{wipe();page('choose')};
+</script></body></html>
